@@ -3848,5 +3848,16 @@
   "cloud_aoi": 0.6688,
   "nodata_aoi": 0.0,
   "status": "cloudy"
+ },
+ {
+  "date": "2026-12-12",
+  "id": "S2C_MSIL2A_20261212T190811_R013_T10TES_20261212T215023",
+  "tile_cloud": 51.19459,
+  "baseline": "05.13",
+  "offset": 1000,
+  "cloud_context": 0.9935,
+  "cloud_aoi": 0.6759,
+  "nodata_aoi": 0.0,
+  "status": "cloudy"
  }
 ]
