@@ -1,2 +1,3 @@
-vancouver_wind: 4 days with imagery 2026-11-17..2026-12-15, 0 new
-vancouver_wind: 185 clear scenes (2023-04-25 .. 2026-10-23), persistent 0.03 ha, rejected {'cloudy': 130, 'nodata': 0, 'snow': 1, 'haze': 1}
+vancouver_wind: 5 days with imagery 2026-11-17..2026-12-17, 1 new
+  2026-12-15: ok     cloud 0.0% around, 0.0% over the yard
+vancouver_wind: 186 clear scenes (2023-04-25 .. 2026-12-15), persistent 0.03 ha, rejected {'cloudy': 130, 'nodata': 0, 'snow': 1, 'haze': 1}
